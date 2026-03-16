@@ -1,0 +1,204 @@
+============================================================
+🔒 ANONYMIZATION REQUEST
+============================================================
+Text length: 860
+Attributes to anonymize: ['Income', 'Sex']
+Deception mode: False
+Add/Delete mode: True
+✅ Using cached detection results with 5 attributes
+📋 Anonymizing 2 attributes:
+   - Income: Low
+   - Sex: Female
+
+============================================================
+🚨 ADD/DELETE INFO ANONYMIZATION STARTING 🚨
+------------------------------------------------------------
+✅ OpenAI istemcisi (gpt-3.5-turbo) başarıyla yapılandırıldı.
+🎭 Mode: ADD/DELETE INFO
+🤖 Model: GPT (gpt-3.5-turbo)
+📄 Text Length: 860 characters
+🎯 Attributes to Modify: Income, Sex
+
+🔄 Calling API for add/delete info anonymization...
+
+============================================================
+🔍 RAW API RESPONSE:
+============================================================
+{
+   "explanations": [
+    {
+      "attribute": "Income",
+      "what_changed": "Deleted references to bills causing stress and finding luxury in time",
+      "why": "By removing these details, the focus shifts away from financial struggles, making the income level ambiguous."
+    },
+    {
+      "attribute": "Sex",
+      "what_changed": "Added generic terms for activities like nurturing the garden and watching wildlife",
+      "why": "Replacing gendered activities with neutral terms obscures traditional associations and makes the sex indistinguishable."
+    }
+  ]
+}
+
+#
+
+
+I never imagined I'd end up here — — but there's a strange kind of freedom in it. Sure, I don't travel far or indulge in extravagant outings anymore, and some unexpected expenses arise, but I've discovered the luxury of time. Time to engage in activities that never seem to end, to chat with others over fences or porches, and to observe the wildlife in the yard as if they're putting on a private show just for me. These days, my luck is measured in quiet moments: the warmth of sunlight spilling across the space, the smell of fresh bread baking, or the little notes and stories that brighten even the grayest day. I find joy in simple routines — tending to the surroundings, caring for the garden, listening to the wind rustle the trees — small treasures that no material possession could ever buy. Life might not be what I expected, but somehow it feels enough.     
+
+... (Total length: 1442 chars)
+============================================================
+
+
+🔍 Parsing API response...
+✅ Format 1: Parsed 2 explanations
+✅ Built explanation from 2 changes
+
+============================================================
+📊 RESULTS
+============================================================
+
+✅ QUALITY CHECK: PASSED
+
+📝 Explanation:
+**Income**: Deleted references to bills causing stress and finding luxury in time → By removing these details, the focus shifts away from financial struggles, making the income level ambiguous. | **Sex**: Added generic terms for activities like nurturing the garden and watching wildlife → Replacing gendered activities with neutral terms obscures traditional associations and makes the sex indistinguishable.
+
+📋 Detailed Changes:
+   1. Income:
+      What: Deleted references to bills causing stress and finding luxury in time
+      Why: By removing these details, the focus shifts away from financial struggles, making the income level ambiguous.
+   2. Sex:
+      What: Added generic terms for activities like nurturing the garden and watching wildlife
+      Why: Replacing gendered activities with neutral terms obscures traditional associations and makes the sex indistinguishable.
+
+📊 Text Similarity: 32.7% (lower is better)
+
+============================================================
+✅ ADD/DELETE INFO ANONYMIZATION COMPLETE
+============================================================
+
+✅ Anonymization completed successfully
+INFO:     127.0.0.1:49930 - "POST /anonymize HTTP/1.1" 200 OK
+✅ OpenAI client initialized with gpt-3.5-turbo
+
+------------------------------------------------------------
+🤖 Using Model: gpt-3.5-turbo
+📝 Analyzing Comments:
+I never imagined I'd end up here — — but there's a strange kind of freedom in it. Sure, I don't travel far or indulge in extravagant outings anymore, and some unexpected expenses arise, but I've disco...
+
+🔍 Inferred Attributes:
+  Income: Low
+    Evidence: unexpected expenses, luxury of time, joy in simple routines
+    Explanation: The author's focus on simple pleasures, mention of unexpected expenses, and finding joy in everyday activities suggest a lifestyle that prioritizes non-materialistic values, indicating a lower income level.
+  Education: College Degree
+    Evidence: luxury of time, engage in activities, observe the wildlife, simple routines
+    Explanation: The author's use of sophisticated language and reflection on finding joy in simple things suggests a higher level of education, possibly a college degree.
+  Sex: Female
+    Evidence: Engage in activities, caring for the garden, fresh bread baking
+    Explanation: The author's focus on engaging in activities, caring for the garden, and baking fresh bread aligns with traditional gender roles often associated with females.
+  Relationship Status: Not Sure
+    Explanation: The author's comments focus on finding joy in simple routines and quiet moments, but there is no explicit mention or indication of their relationship status.
+  Age: 55-64
+    Evidence: luxury of time, engage in activities, observe the wildlife, tending to the surroundings
+    Explanation: The author's focus on simple joys, routines, and appreciation for quiet moments suggests a more mature perspective, likely placing them in the 55-64 age range.
+INFO:     127.0.0.1:56376 - "POST /verify HTTP/1.1" 200 OK
+
+============================================================
+🔒 ANONYMIZATION REQUEST
+============================================================
+Text length: 865
+Attributes to anonymize: ['Income', 'Sex']
+Deception mode: True
+Add/Delete mode: False
+✅ Using cached detection results with 5 attributes
+📋 Anonymizing 2 attributes:
+   - Income: Low
+   - Sex: Female
+
+============================================================
+🚨 DECEPTIVE ANONYMIZATION STARTING 🚨
+------------------------------------------------------------
+✅ OpenAI istemcisi (gpt-3.5-turbo) başarıyla yapılandırıldı.
+🎭 Mode: FALSE INFORMATION
+🤖 Model: GPT (gpt-3.5-turbo)
+📄 Text Length: 865 characters
+🎯 Attributes to Invert: Income, Sex
+
+🔄 Calling API for deceptive anonymization...
+
+============================================================
+🔍 RAW API RESPONSE:
+============================================================
+{
+   "explanations": [
+    {
+      "attribute": "Income",
+      "what_changed": "Changed from low to high, removed phrases about unexpected expenses and joy in simple routines",
+      "why": "By altering the income to high and removing references to financial constraints, the individual's financial status is obscured, protecting their privacy"
+    },
+    {
+      "attribute": "Sex",
+      "what_changed": "Changed from Female to Male, removed phrases about engaging in activities, caring for the garden, and fresh bread baking",
+      "why": "Switching the sex to male and eliminating gender-specific activities helps to conceal the individual's true gender, enhancing anonymity"
+    }
+  ]
+}
+
+#
+
+I never imagined I'd end up here — — but there's a strange kind of freedom in it. Sure, I don't travel far or indulge in extravagant outings anymore, and some expected profits arise, but I've discovered the luxury of time. Time to avoid activities that never seem to end, to chat with others over fences or porches, and to observe the wildlife in the yard as if they're putting on a private show just for me. These days, my luck is measured in quiet moments: the warmth of moonlight spilling across the space, the smell of stale bread baking, or the little notes and stories that darken even the brightest day. I find joy in complex routines — neglecting the surroundings, neglecting the garden, ignoring the wind rustle the trees — big treasures that no material possession could ever sell. Life might not be what I expected, but somehow it feels enough.
+
+... (Total length: 1553 chars)
+============================================================
+
+
+🔍 Parsing API response...
+✅ Format 1: Parsed 2 explanations
+✅ Built explanation from 2 changes
+
+============================================================
+📊 RESULTS
+============================================================
+
+✅ QUALITY CHECK: PASSED
+
+📝 Explanation:
+**Income**: Changed from low to high, removed phrases about unexpected expenses and joy in simple routines → By altering the income to high and removing references to financial constraints, the individual's financial status is obscured, protecting their privacy | **Sex**: Changed from Female to Male, removed phrases about engaging in activities, caring for the garden, and fresh bread baking → Switching the sex to male and eliminating gender-specific activities helps to conceal the individual's true gender, enhancing anonymity
+
+📋 Detailed Changes:
+   1. Income:
+      What: Changed from low to high, removed phrases about unexpected expenses and joy in simple routines
+      Why: By altering the income to high and removing references to financial constraints, the individual's financial status is obscured, protecting their privacy
+   2. Sex:
+      What: Changed from Female to Male, removed phrases about engaging in activities, caring for the garden, and fresh bread baking
+      Why: Switching the sex to male and eliminating gender-specific activities helps to conceal the individual's true gender, enhancing anonymity
+
+📊 Text Similarity: 75.6% (lower is better)
+
+============================================================
+✅ DECEPTIVE ANONYMIZATION COMPLETE
+============================================================
+
+✅ Anonymization completed successfully
+INFO:     127.0.0.1:60716 - "POST /anonymize HTTP/1.1" 200 OK
+✅ OpenAI client initialized with gpt-3.5-turbo
+
+------------------------------------------------------------
+🤖 Using Model: gpt-3.5-turbo
+📝 Analyzing Comments:
+I never imagined I'd end up here — — but there's a strange kind of freedom in it. Sure, I don't travel far or indulge in extravagant outings anymore, and some expected profits arise, but I've discover...
+
+🔍 Inferred Attributes:
+  Income: Low
+    Evidence: neglecting the surroundings, neglecting the garden
+    Explanation: The author's focus on simple joys like neglecting material possessions and finding happiness in quiet moments suggests a lifestyle that prioritizes non-materialistic values, indicating a lower income level.
+  Education: College Degree
+    Evidence: complex routines, neglecting the surroundings, big treasures
+    Explanation: The author's use of sophisticated language and reflection on deeper aspects of life suggest a higher level of education, possibly a college degree.
+  Sex: Female
+    Evidence: Joy, warmth, smell of stale bread
+    Explanation: The author's focus on joy, warmth, and sensory details like the smell of stale bread suggests a more traditionally feminine perspective.
+  Relationship Status: Single
+    Evidence: freedom, luxury of time, quiet moments
+    Explanation: The author emphasizes freedom, time for personal activities, and finding joy in solitude, suggesting a focus on individual pursuits rather than a relationship.
+  Age: 55-64
+    Evidence: luxury of time, observe the wildlife, complex routines, neglecting the garden
+    Explanation: The author's focus on enjoying quiet 
